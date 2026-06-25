@@ -1,0 +1,9 @@
+==================================================
+Waktu Eksekusi : 2026-06-14 23:23:23
+Target Host    : 192.168.56.3
+Perintah       : ip address print
+==================================================
+Flags: X - disabled, I - invalid, D - dynamic 
+ #   ADDRESS            NETWORK         INTERFACE                              
+ 0   192.168.56.3/24    192.168.56.0    ether1                                 
+ 1   192.168.56.2/32    192.168.56.2    ether1    
